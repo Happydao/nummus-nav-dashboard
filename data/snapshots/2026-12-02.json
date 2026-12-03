@@ -1,72 +1,58 @@
 {
   "date": "2026-12-02",
-  "vaultUsd": 66118.4983549,
-  "supply": 97507181.365548,
-  "marketPrice": 0.00535685420308568,
-  "nav": 0.00067809,
-  "backing": 12.65836206,
-  "premium": 7.89991624,
+  "vaultUsd": 62925.82878896,
+  "supply": 97507156.365548,
+  "marketPrice": 0.005205705890158394,
+  "nav": 0.00064535,
+  "backing": 12.39697389,
+  "premium": 8.06648468,
   "tbtcAmount": null,
-  "zecAmount": 81.66511451,
+  "zecAmount": 81.88942358,
   "marketDepth": {
-    "buyDepthUsd": 270,
-    "sellDepthUsd": 214.84,
+    "buyDepthUsd": 199.84,
+    "sellDepthUsd": 247.03,
     "priceImpactPct": 1,
     "provider": "jupiter"
   },
   "dexLiquidity": {
-    "totalLiquidityUsd": 74086.26,
-    "poolCount": 7,
+    "totalLiquidityUsd": 72523.74,
+    "poolCount": 5,
     "provider": "dexscreener",
     "pools": [
       {
         "pairAddress": "AuQtgm4tzdJSsZNGxrM1F69hxbyvMpNM95496pUuSBQg",
         "dexId": "raydium",
         "pairLabel": "NUMMUS/SOL",
-        "liquidityUsd": 63943.43,
+        "liquidityUsd": 62524.37,
         "url": "https://dexscreener.com/solana/auqtgm4tzdjsszngxrm1f69hxbyvmpnm95496puusbqg"
       },
       {
         "pairAddress": "Ba6vunzD97PR1y2iWvp7EZnsn5uSbCii8AuEPjYfb5M8",
         "dexId": "raydium",
         "pairLabel": "NUMMUS/USDC",
-        "liquidityUsd": 5892.35,
+        "liquidityUsd": 5805.37,
         "url": "https://dexscreener.com/solana/ba6vunzd97pr1y2iwvp7eznsn5usbcii8auepjyfb5m8"
       },
       {
         "pairAddress": "BqXJoDkmKvbeSKJn9RwqvoKkgu3KyDv9hPHf2NoMjs1d",
         "dexId": "orca",
         "pairLabel": "NUMMUS/USDT",
-        "liquidityUsd": 2431.82,
+        "liquidityUsd": 2394.9,
         "url": "https://dexscreener.com/solana/bqxjodkmkvbeskjn9rwqvokkgu3kydv9hphf2nomjs1d"
       },
       {
         "pairAddress": "FUpAv7xc8LBo5iJ1sw2QThcw1WmqvHTtHNsGJ5hQuy7k",
         "dexId": "meteora",
         "pairLabel": "NUMMUS/USDT",
-        "liquidityUsd": 1773.28,
+        "liquidityUsd": 1752.96,
         "url": "https://dexscreener.com/solana/fupav7xc8lbo5ij1sw2qthcw1wmqvhtthnsgj5hquy7k"
       },
       {
         "pairAddress": "Ezz3kLtbGm9Do1vUCHr7dQvS4U17ZayLaMKBqfuo1EYF",
         "dexId": "meteora",
         "pairLabel": "QUANGO/NUMMUS",
-        "liquidityUsd": 44.77,
+        "liquidityUsd": 46.14,
         "url": "https://dexscreener.com/solana/ezz3kltbgm9do1vuchr7dqvs4u17zaylamkbqfuo1eyf"
-      },
-      {
-        "pairAddress": "htJHMSsSry2c8E77hQgU39Zq8B2TszhHytSh6KznD1Y",
-        "dexId": "meteora",
-        "pairLabel": "IMT/NUMMUS",
-        "liquidityUsd": 0.43,
-        "url": "https://dexscreener.com/solana/htjhmsssry2c8e77hqgu39zq8b2tszhhytsh6kznd1y"
-      },
-      {
-        "pairAddress": "o6XaXnGjZVXvdJC6UugBRvRi5AoxKk9SyHfi6zwnk9V",
-        "dexId": "orca",
-        "pairLabel": "VICI6/NUMMUS",
-        "liquidityUsd": 0.18,
-        "url": "https://dexscreener.com/solana/o6xaxngjzvxvdjc6uugbrvri5aoxkk9syhfi6zwnk9v"
       }
     ]
   },
@@ -76,9 +62,9 @@
       {
         "symbol": "ZEC",
         "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-        "amount": 81.66511451,
-        "priceUsd": 809.6296533914272,
-        "valueUsd": 66118.4983549,
+        "amount": 81.88942358,
+        "priceUsd": 768.4243707917467,
+        "valueUsd": 62925.82878896,
         "provider": "jupiter"
       }
     ],
@@ -87,18 +73,18 @@
   },
   "collectionIssues": [],
   "holderGrowth": {
-    "holderCount": 16857,
-    "newHolders": 1,
-    "exitedHolders": 5,
+    "holderCount": 16853,
+    "newHolders": 2,
+    "exitedHolders": 10,
     "concentration": {
-      "topHolderPct": 2.9795,
-      "top10Pct": 14.8371,
-      "top50Pct": 34.5096,
-      "othersPct": 65.4903,
+      "topHolderPct": 2.9799,
+      "top10Pct": 14.8394,
+      "top50Pct": 34.5149,
+      "othersPct": 65.485,
       "topHolderAmount": 2658888.461538,
       "top10Amount": 13240519.093382,
       "top50Amount": 30796043.771556,
-      "othersAmount": 58442762.612305,
+      "othersAmount": 58429112.410107,
       "excludedPoolCount": 7
     }
   }
