@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:10:20.884Z",
+  "generatedAt": "2026-12-10T23:49:25.575Z",
   "records": [
     {
       "date": "2025-06-16",
@@ -24132,12 +24132,12 @@
     },
     {
       "date": "2026-12-10",
-      "vaultUsd": 62054.29008175,
+      "vaultUsd": 61615.11169968,
       "supply": 97462951.766316,
       "marketPrice": 0.004838660956447874,
-      "nav": 0.0006367,
-      "backing": 13.15859916,
-      "premium": 7.59959315,
+      "nav": 0.00063219,
+      "backing": 13.06539156,
+      "premium": 7.65380812,
       "tbtcAmount": null,
       "zecAmount": 82.74189087,
       "dexLiquidity": {
@@ -24189,8 +24189,8 @@
             "symbol": "ZEC",
             "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
             "amount": 82.74189087,
-            "priceUsd": 749.9742806125147,
-            "valueUsd": 62054.29008175,
+            "priceUsd": 744.6664688444506,
+            "valueUsd": 61615.11169968,
             "provider": "jupiter"
           }
         ],
