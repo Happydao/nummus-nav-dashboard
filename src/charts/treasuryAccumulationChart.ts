@@ -37,10 +37,21 @@ export function treasuryAccumulationChart(options: { history: HistoryFile; range
     const step = 10 ** Math.floor(Math.log10(max)) / 4;
     return Math.ceil(max * 1.15 / step) * step;
   };
-  const tMax = upper("tbtc"), zMax = upper("zec");
+  // Anchor the two token scales to the actual balances at the strategy change.
+  const finalTbtc = [...tbtc.entries()].sort(([a], [b]) => a.localeCompare(b)).at(-1)?.[1];
+  const initialZec = [...zec.entries()].sort(([a], [b]) => a.localeCompare(b))[0]?.[1];
+  const conversionRatio = valid(finalTbtc) && finalTbtc > 0 && valid(initialZec) && initialZec > 0
+    ? initialZec / finalTbtc : null;
+  const tMax = conversionRatio ? Math.max(upper("tbtc"), upper("zec") / conversionRatio) : upper("tbtc");
+  const zMax = conversionRatio ? tMax * conversionRatio : upper("zec");
   const y = (value: number, max: number) => P.top + (1 - value / max) * (bottom - P.top);
   function series(key: "tbtc" | "zec", max: number, color: string): string {
     let pen = false;
+    const firstZec = points.find(p => valid(p.zec));
+    const lastTbtc = points.filter(p => valid(p.tbtc)).at(-1);
+    // Bridge the observation dates without introducing a synthetic balance.
+    const bridge = key === "zec" && conversionRatio && firstZec && lastTbtc
+      ? `M ${x(lastTbtc.date).toFixed(2)} ${y(lastTbtc.tbtc!, tMax).toFixed(2)} L ${x(firstZec.date).toFixed(2)} ${y(firstZec.zec!, zMax).toFixed(2)}` : "";
     const path = points.map(p => {
       const value = p[key];
       if (!valid(value)) { pen = false; return ""; }
@@ -49,7 +60,7 @@ export function treasuryAccumulationChart(options: { history: HistoryFile; range
       return command;
     }).join(" ");
     const observations = points.filter(p => valid(p[key]));
-    return `<path class="treasury-series" stroke="${color}" d="${path}" />${observations.map((p, i) => i === 0 || i === observations.length - 1 ? `<circle fill="${color}" cx="${x(p.date)}" cy="${y(p[key]!, max)}" r="4" />` : "").join("")}`;
+    return `<path class="treasury-series" stroke="${color}" d="${bridge} ${path}" />${observations.map((p, i) => i === 0 || i === observations.length - 1 ? `<circle fill="${color}" cx="${x(p.date)}" cy="${y(p[key]!, max)}" r="4" />` : "").join("")}`;
   }
   const ticks = [0, .25, .5, .75, 1];
   const dateCount = Math.min(typeof window !== "undefined" && window.innerWidth <= 620 ? 3 : 5, Math.max(2, points.length));
@@ -87,6 +98,6 @@ export function treasuryAccumulationChart(options: { history: HistoryFile; range
 }
 
 function transitionInfoTip(): string {
-  const text = "Following the community's decision, Nummus began transitioning its entire treasury and ongoing accumulation strategy from tBTC to Zcash (ZEC) on November 22, 2026. The orange line preserves historical tBTC balances on the left axis; the green line tracks ZEC holdings on the right axis, including the initial converted treasury balance. The grey dashed vertical line marks the transition date. The two independent scales measure different token units, so line heights are not directly comparable. " + SAFETY_NET_BUYBACK_EXPLANATION;
+  const text = "Following the community's decision, Nummus began transitioning its entire treasury and ongoing accumulation strategy from tBTC to Zcash (ZEC) on November 22, 2026. The orange line preserves historical tBTC balances on the left axis; the green line tracks ZEC holdings on the right axis, including the initial converted treasury balance. The grey dashed vertical line marks the transition date. The axes measure different token units and are aligned using the final tBTC balance and initial ZEC balance at the transition, so the two phases connect visually. This alignment does not imply equal token quantities or market values. " + SAFETY_NET_BUYBACK_EXPLANATION;
   return `<span class="info-tip" tabindex="0" aria-label="${text}">i<span class="info-popover" role="tooltip">${text}</span></span>`;
 }

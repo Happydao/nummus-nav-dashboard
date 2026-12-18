@@ -14,7 +14,7 @@ export function strategyTransitionMarker(
   showLabel = false
 ): string {
   return referenceMarker(points, top, bottom, maintenance.restartDate, "strategy-transition", "tBTC to ZEC treasury strategy transition · November 22, 2026", showLabel ? "tBTC → ZEC · Nov 22" : "")
-    + referenceMarker(points, top, bottom, SAFETY_NET_BUYBACK_DATE, "strategy-transition safety-net-buyback", "Safety Net Buyback · December 18, 2026", showLabel ? "Safety Net Buyback · Dec 18" : "");
+    + referenceMarker(points, top, bottom, SAFETY_NET_BUYBACK_DATE, "strategy-transition safety-net-buyback", "Safety Net Buyback · December 18, 2026", "");
 }
 
 function referenceMarker(
