@@ -1,16 +1,16 @@
 {
   "date": "2026-12-18",
-  "vaultUsd": 46728.10144876,
+  "vaultUsd": 46903.28776911,
   "supply": 96273719.349426,
   "marketPrice": 0.005737348763617316,
-  "nav": 0.00048537,
-  "backing": 8.45983084,
-  "premium": 11.82056733,
+  "nav": 0.00048719,
+  "backing": 8.49155281,
+  "premium": 11.77640913,
   "tbtcAmount": null,
   "zecAmount": 73.38460082,
   "marketDepth": {
-    "buyDepthUsd": 207.5,
-    "sellDepthUsd": 237.34,
+    "buyDepthUsd": 214.84,
+    "sellDepthUsd": 199.84,
     "priceImpactPct": 1,
     "provider": "jupiter"
   },
@@ -77,8 +77,8 @@
         "symbol": "ZEC",
         "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
         "amount": 73.38460082,
-        "priceUsd": 636.7562257832903,
-        "valueUsd": 46728.10144876,
+        "priceUsd": 639.1434612304561,
+        "valueUsd": 46903.28776911,
         "provider": "jupiter"
       }
     ],
