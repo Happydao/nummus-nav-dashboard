@@ -3,7 +3,7 @@ import { maintenance } from "../utils/maintenance.js";
 export const STRATEGY_TRANSITION_EXPLANATION = "The vertical dashed line marks November 22, 2026, when Nummus began transitioning its entire treasury and ongoing accumulation strategy from tBTC to Zcash (ZEC), following the community's decision.";
 
 export const SAFETY_NET_BUYBACK_DATE = "2026-12-18";
-export const SAFETY_NET_BUYBACK_EXPLANATION = "The green vertical dashed line marks December 18, 2026, when part of the ZEC treasury was used to buy back NUMMUS under the Safety Net mechanism to support the market price. The Safety Net allows up to one fifth of the accumulated ZEC reserve to be deployed for NUMMUS buybacks; at least four fifths remain in reserve.";
+export const SAFETY_NET_BUYBACK_EXPLANATION = "A green vertical dashed line marks a Safety Net Buyback: part of the ZEC treasury is used to buy back NUMMUS to support its market price, in accordance with the rules on the main website, nummus.meme. Up to one fifth of the accumulated ZEC reserve may be deployed; at least four fifths remain in reserve.";
 
 // Use visible chart coordinates so the reference follows each chart's range and zoom,
 // including charts whose dates are spaced by observation index rather than calendar time.

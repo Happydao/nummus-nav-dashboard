@@ -15,7 +15,7 @@ body {
     radial-gradient(circle at top left, rgba(35, 112, 77, 0.22), transparent 32rem),
     linear-gradient(180deg, #0d1a13 0%, #191814 45%, #060c09 100%);
   margin: 0;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .shell {
@@ -2493,7 +2493,7 @@ h2 {
 }
 @media (max-width: 620px) {
   .topbar,
-  [data-theme="light"] .topbar { padding: 16px; gap: 16px; position: relative; }
+  [data-theme="light"] .topbar { padding: 16px; gap: 16px; position: sticky; }
   .brand img,
   [data-theme="light"] .brand img { width: 46px; height: 46px; }
   .brand strong { font-size: 18px; }
