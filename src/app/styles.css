@@ -2522,3 +2522,5 @@ h2 {
 
 .chart-guide-section { display: block; }
 .chart-guide-section + .chart-guide-section { margin-top: 12px; }
+
+.strategy-transition.safety-net-buyback { stroke: #159957; }

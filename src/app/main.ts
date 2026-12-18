@@ -1,4 +1,4 @@
-import { STRATEGY_TRANSITION_EXPLANATION } from "../charts/strategyTransition.js";
+import { SAFETY_NET_BUYBACK_EXPLANATION, STRATEGY_TRANSITION_EXPLANATION } from "../charts/strategyTransition.js";
 import { treasuryAccumulationChart } from "../charts/treasuryAccumulationChart.js";
 import { maintenance } from "../utils/maintenance.js";
 import "./styles.css";
@@ -109,6 +109,10 @@ async function render(): Promise<void> {
             <div class="strategy-transition-key">
               <svg viewBox="0 0 12 20" width="12" height="20" aria-hidden="true" focusable="false"><line class="strategy-transition" x1="6" x2="6" y1="1" y2="19" /></svg>
               <span>tBTC → ZEC strategy transition · Nov 22, 2026</span>
+            </div>
+            <div class="strategy-transition-key">
+              <svg viewBox="0 0 12 20" width="12" height="20" aria-hidden="true" focusable="false"><line class="strategy-transition safety-net-buyback" x1="6" x2="6" y1="1" y2="19" /></svg>
+              <span>Safety Net Buyback · Dec 18, 2026</span>
             </div>
           </div>
         </div>
@@ -372,7 +376,7 @@ function themeToggle(theme: Theme): string {
 
 function directionInfoTip(): string {
   const text = "The arrow shows the numerical direction of change: up means the value increased and down means it decreased. Color shows the effect: green is favorable, red is unfavorable and grey is unchanged. A red upward arrow therefore means the value increased but the movement is considered unfavorable for that metric.";
-  return `<span class="info-tip direction-info-tip" tabindex="0" aria-label="${escapeHtml(`${text} ${STRATEGY_TRANSITION_EXPLANATION}`)}">i<span class="info-popover" role="tooltip"><span class="chart-guide-section">${escapeHtml(text)}</span><span class="chart-guide-section"><b>Treasury strategy transition</b><br>${escapeHtml(STRATEGY_TRANSITION_EXPLANATION)}</span></span></span>`;
+  return `<span class="info-tip direction-info-tip" tabindex="0" aria-label="${escapeHtml(`${text} ${STRATEGY_TRANSITION_EXPLANATION} ${SAFETY_NET_BUYBACK_EXPLANATION}`)}">i<span class="info-popover" role="tooltip"><span class="chart-guide-section">${escapeHtml(text)}</span><span class="chart-guide-section"><b>Treasury strategy transition</b><br>${escapeHtml(STRATEGY_TRANSITION_EXPLANATION)}</span><span class="chart-guide-section"><b>Safety Net Buyback</b><br>${escapeHtml(SAFETY_NET_BUYBACK_EXPLANATION)}</span></span></span>`;
 }
 
 function attachThemeHandler(): void {

@@ -1,4 +1,4 @@
-import { strategyTransitionMarker } from "./strategyTransition.js";
+import { SAFETY_NET_BUYBACK_EXPLANATION, strategyTransitionMarker } from "./strategyTransition.js";
 import { maintenance } from "../utils/maintenance.js";
 import type { HistoryFile } from "../utils/history.js";
 import { applyZoomWindow, chartZoomControls, type ChartZoomWindow, type RangeKey } from "./lineChart.js";
@@ -87,6 +87,6 @@ export function treasuryAccumulationChart(options: { history: HistoryFile; range
 }
 
 function transitionInfoTip(): string {
-  const text = "Following the community's decision, Nummus began transitioning its entire treasury and ongoing accumulation strategy from tBTC to Zcash (ZEC) on November 22, 2026. The orange line preserves historical tBTC balances on the left axis; the green line tracks ZEC holdings on the right axis, including the initial converted treasury balance. The dashed vertical line marks the transition date. The two independent scales measure different token units, so line heights are not directly comparable.";
+  const text = "Following the community's decision, Nummus began transitioning its entire treasury and ongoing accumulation strategy from tBTC to Zcash (ZEC) on November 22, 2026. The orange line preserves historical tBTC balances on the left axis; the green line tracks ZEC holdings on the right axis, including the initial converted treasury balance. The grey dashed vertical line marks the transition date. The two independent scales measure different token units, so line heights are not directly comparable. " + SAFETY_NET_BUYBACK_EXPLANATION;
   return `<span class="info-tip" tabindex="0" aria-label="${text}">i<span class="info-popover" role="tooltip">${text}</span></span>`;
 }
