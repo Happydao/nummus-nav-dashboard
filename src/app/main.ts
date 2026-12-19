@@ -112,7 +112,7 @@ async function render(): Promise<void> {
             </div>
             <div class="strategy-transition-key">
               <svg viewBox="0 0 12 20" width="12" height="20" aria-hidden="true" focusable="false"><line class="strategy-transition safety-net-buyback" x1="6" x2="6" y1="1" y2="19" /></svg>
-              <span>Safety Net Buyback · Dec 18, 2026</span>
+              <span>Safety Net Buyback</span>
             </div>
           </div>
         </div>
