@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:45:43.905Z",
+  "generatedAt": "2026-12-20T07:44:26.566Z",
   "records": [
     {
       "date": "2025-06-16",
@@ -25070,22 +25070,22 @@
     },
     {
       "date": "2026-12-20",
-      "vaultUsd": 49374.16587297,
+      "vaultUsd": 49222.55994402,
       "supply": 96273719.349426,
-      "marketPrice": 0.006195590589490571,
-      "nav": 0.00051285,
-      "backing": 8.27766123,
-      "premium": 12.08070701,
+      "marketPrice": 0.006134932800525415,
+      "nav": 0.00051128,
+      "backing": 8.33391362,
+      "premium": 11.99916445,
       "tbtcAmount": null,
       "zecAmount": 73.7087037,
       "marketDepth": {
-        "buyDepthUsd": 393.44,
-        "sellDepthUsd": 69.84,
+        "buyDepthUsd": 109.92,
+        "sellDepthUsd": 359.69,
         "priceImpactPct": 1,
         "provider": "jupiter"
       },
       "dexLiquidity": {
-        "totalLiquidityUsd": 74021.99,
+        "totalLiquidityUsd": 73586.45,
         "poolCount": 4,
         "provider": "dexscreener",
         "pools": [
@@ -25093,14 +25093,14 @@
             "pairAddress": "AuQtgm4tzdJSsZNGxrM1F69hxbyvMpNM95496pUuSBQg",
             "dexId": "raydium",
             "pairLabel": "NUMMUS/SOL",
-            "liquidityUsd": 63145.51,
+            "liquidityUsd": 62740.44,
             "url": "https://dexscreener.com/solana/auqtgm4tzdjsszngxrm1f69hxbyvmpnm95496puusbqg"
           },
           {
             "pairAddress": "Ba6vunzD97PR1y2iWvp7EZnsn5uSbCii8AuEPjYfb5M8",
             "dexId": "raydium",
             "pairLabel": "NUMMUS/USDC",
-            "liquidityUsd": 6360.39,
+            "liquidityUsd": 6337.31,
             "url": "https://dexscreener.com/solana/ba6vunzd97pr1y2iwvp7eznsn5usbcii8auepjyfb5m8"
           },
           {
@@ -25114,7 +25114,7 @@
             "pairAddress": "FUpAv7xc8LBo5iJ1sw2QThcw1WmqvHTtHNsGJ5hQuy7k",
             "dexId": "meteora",
             "pairLabel": "NUMMUS/USDT",
-            "liquidityUsd": 1915.59,
+            "liquidityUsd": 1908.2,
             "url": "https://dexscreener.com/solana/fupav7xc8lbo5ij1sw2qthcw1wmqvhtthnsgj5hquy7k"
           }
         ]
@@ -25126,8 +25126,8 @@
             "symbol": "ZEC",
             "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
             "amount": 73.7087037,
-            "priceUsd": 669.8553005886937,
-            "valueUsd": 49374.16587297,
+            "priceUsd": 667.7984752568391,
+            "valueUsd": 49222.55994402,
             "provider": "jupiter"
           }
         ],
@@ -25136,18 +25136,18 @@
       },
       "collectionIssues": [],
       "holderGrowth": {
-        "holderCount": 16743,
-        "newHolders": 0,
+        "holderCount": 16744,
+        "newHolders": 1,
         "exitedHolders": 5,
         "concentration": {
-          "topHolderPct": 2.856,
-          "top10Pct": 14.7711,
-          "top50Pct": 34.7103,
-          "othersPct": 65.2896,
+          "topHolderPct": 2.8557,
+          "top10Pct": 14.7695,
+          "top50Pct": 34.7065,
+          "othersPct": 65.2934,
           "topHolderAmount": 2543284.615384,
           "top10Amount": 13153632.101252,
           "top50Amount": 30909384.603967,
-          "othersAmount": 58140106.60012,
+          "othersAmount": 58149849.38401,
           "excludedPoolCount": 7
         }
       }
