@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:37:57.325Z",
+  "generatedAt": "2026-12-25T23:47:19.666Z",
   "records": [
     {
       "date": "2025-06-16",
@@ -25511,16 +25511,22 @@
     },
     {
       "date": "2026-12-25",
-      "vaultUsd": 59815.84717708,
+      "vaultUsd": 60588.92808545,
       "supply": 96273619.349425,
-      "marketPrice": 0.005597279407387361,
-      "nav": 0.00062131,
-      "backing": 11.10021414,
-      "premium": 9.00883521,
+      "marketPrice": 0.005653744874238475,
+      "nav": 0.00062934,
+      "backing": 11.13138307,
+      "premium": 8.98360961,
       "tbtcAmount": null,
       "zecAmount": 74.3945757,
+      "marketDepth": {
+        "buyDepthUsd": 124.92,
+        "sellDepthUsd": 328.13,
+        "priceImpactPct": 1,
+        "provider": "jupiter"
+      },
       "dexLiquidity": {
-        "totalLiquidityUsd": 70495.5,
+        "totalLiquidityUsd": 71365.8,
         "poolCount": 6,
         "provider": "dexscreener",
         "pools": [
@@ -25528,28 +25534,28 @@
             "pairAddress": "AuQtgm4tzdJSsZNGxrM1F69hxbyvMpNM95496pUuSBQg",
             "dexId": "raydium",
             "pairLabel": "NUMMUS/SOL",
-            "liquidityUsd": 60158.59,
+            "liquidityUsd": 60934.03,
             "url": "https://dexscreener.com/solana/auqtgm4tzdjsszngxrm1f69hxbyvmpnm95496puusbqg"
           },
           {
             "pairAddress": "Ba6vunzD97PR1y2iWvp7EZnsn5uSbCii8AuEPjYfb5M8",
             "dexId": "raydium",
             "pairLabel": "NUMMUS/USDC",
-            "liquidityUsd": 6029.18,
+            "liquidityUsd": 6087.7,
             "url": "https://dexscreener.com/solana/ba6vunzd97pr1y2iwvp7eznsn5usbcii8auepjyfb5m8"
           },
           {
             "pairAddress": "BqXJoDkmKvbeSKJn9RwqvoKkgu3KyDv9hPHf2NoMjs1d",
             "dexId": "orca",
             "pairLabel": "NUMMUS/USDT",
-            "liquidityUsd": 2492.02,
+            "liquidityUsd": 2512.73,
             "url": "https://dexscreener.com/solana/bqxjodkmkvbeskjn9rwqvokkgu3kydv9hphf2nomjs1d"
           },
           {
             "pairAddress": "FUpAv7xc8LBo5iJ1sw2QThcw1WmqvHTtHNsGJ5hQuy7k",
             "dexId": "meteora",
             "pairLabel": "NUMMUS/USDT",
-            "liquidityUsd": 1815.1,
+            "liquidityUsd": 1830.72,
             "url": "https://dexscreener.com/solana/fupav7xc8lbo5ij1sw2qthcw1wmqvhtthnsgj5hquy7k"
           },
           {
@@ -25563,7 +25569,7 @@
             "pairAddress": "o6XaXnGjZVXvdJC6UugBRvRi5AoxKk9SyHfi6zwnk9V",
             "dexId": "orca",
             "pairLabel": "VICI6/NUMMUS",
-            "liquidityUsd": 0.2,
+            "liquidityUsd": 0.21,
             "url": "https://dexscreener.com/solana/o6xaxngjzvxvdjc6uugbrvri5aoxkk9syhfi6zwnk9v"
           }
         ]
@@ -25575,8 +25581,8 @@
             "symbol": "ZEC",
             "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
             "amount": 74.3945757,
-            "priceUsd": 804.0350605438521,
-            "valueUsd": 59815.84717708,
+            "priceUsd": 814.4266905934167,
+            "valueUsd": 60588.92808545,
             "provider": "jupiter"
           }
         ],
@@ -25585,26 +25591,20 @@
       },
       "collectionIssues": [],
       "holderGrowth": {
-        "holderCount": 16714,
-        "newHolders": 3,
-        "exitedHolders": 3,
+        "holderCount": 16713,
+        "newHolders": 4,
+        "exitedHolders": 5,
         "concentration": {
-          "topHolderPct": 2.7345,
-          "top10Pct": 14.6861,
-          "top50Pct": 34.92,
-          "othersPct": 65.0799,
+          "topHolderPct": 2.7331,
+          "top10Pct": 14.6787,
+          "top50Pct": 34.9025,
+          "othersPct": 65.0974,
           "topHolderAmount": 2427680.769229,
           "top10Amount": 13038028.255097,
           "top50Amount": 31001254.020101,
-          "othersAmount": 57776505.473862,
+          "othersAmount": 57821057.261532,
           "excludedPoolCount": 7
         }
-      },
-      "marketDepth": {
-        "buyDepthUsd": 370.94,
-        "sellDepthUsd": 90.23,
-        "priceImpactPct": 1,
-        "provider": "jupiter"
       }
     }
   ],
