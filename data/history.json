@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:53:11.323Z",
+  "generatedAt": "2026-12-31T02:16:33.723Z",
   "records": [
     {
       "date": "2025-06-16",
@@ -26068,6 +26068,86 @@
           "excludedPoolCount": 7
         }
       }
+    },
+    {
+      "date": "2026-12-31",
+      "vaultUsd": 74811.46170919,
+      "supply": 96273569.341904,
+      "marketPrice": 0.0052714210909035105,
+      "nav": 0.00077707,
+      "backing": 14.74118623,
+      "premium": 6.78371458,
+      "tbtcAmount": null,
+      "zecAmount": 75.36057855,
+      "dexLiquidity": {
+        "totalLiquidityUsd": 68930.62,
+        "poolCount": 4,
+        "provider": "dexscreener",
+        "pools": [
+          {
+            "pairAddress": "AuQtgm4tzdJSsZNGxrM1F69hxbyvMpNM95496pUuSBQg",
+            "dexId": "raydium",
+            "pairLabel": "NUMMUS/SOL",
+            "liquidityUsd": 58856.57,
+            "url": "https://dexscreener.com/solana/auqtgm4tzdjsszngxrm1f69hxbyvmpnm95496puusbqg"
+          },
+          {
+            "pairAddress": "Ba6vunzD97PR1y2iWvp7EZnsn5uSbCii8AuEPjYfb5M8",
+            "dexId": "raydium",
+            "pairLabel": "NUMMUS/USDC",
+            "liquidityUsd": 5838.33,
+            "url": "https://dexscreener.com/solana/ba6vunzd97pr1y2iwvp7eznsn5usbcii8auepjyfb5m8"
+          },
+          {
+            "pairAddress": "BqXJoDkmKvbeSKJn9RwqvoKkgu3KyDv9hPHf2NoMjs1d",
+            "dexId": "orca",
+            "pairLabel": "NUMMUS/USDT",
+            "liquidityUsd": 2458.79,
+            "url": "https://dexscreener.com/solana/bqxjodkmkvbeskjn9rwqvokkgu3kydv9hphf2nomjs1d"
+          },
+          {
+            "pairAddress": "FUpAv7xc8LBo5iJ1sw2QThcw1WmqvHTtHNsGJ5hQuy7k",
+            "dexId": "meteora",
+            "pairLabel": "NUMMUS/USDT",
+            "liquidityUsd": 1776.93,
+            "url": "https://dexscreener.com/solana/fupav7xc8lbo5ij1sw2qthcw1wmqvhtthnsgj5hquy7k"
+          }
+        ]
+      },
+      "valuationReport": {
+        "source": "Helius DAS current vault assets + Jupiter/Helius/DexScreener/DefiLlama pricing cascade",
+        "pricedAssets": [
+          {
+            "symbol": "ZEC",
+            "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+            "amount": 75.36057855,
+            "priceUsd": 992.7134736573058,
+            "valueUsd": 74811.46170919,
+            "provider": "jupiter"
+          }
+        ],
+        "ignoredAssets": [],
+        "unpricedAssets": []
+      },
+      "collectionIssues": [
+        "marketDepth"
+      ],
+      "holderGrowth": {
+        "holderCount": 16683,
+        "newHolders": 0,
+        "exitedHolders": 0,
+        "concentration": {
+          "topHolderPct": 2.7385,
+          "top10Pct": 14.7076,
+          "top50Pct": 35.0023,
+          "othersPct": 64.9976,
+          "topHolderAmount": 2427680.769229,
+          "top10Amount": 13038028.255097,
+          "top50Amount": 31028897.331476,
+          "othersAmount": 57619248.5062,
+          "excludedPoolCount": 7
+        }
+      }
     }
   ],
   "tbtcHistory": [
@@ -27934,6 +28014,10 @@
     },
     {
       "date": "2026-12-30",
+      "amount": 75.36057855
+    },
+    {
+      "date": "2026-12-31",
       "amount": 75.36057855
     }
   ]
